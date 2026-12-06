@@ -28,9 +28,12 @@
 ## Technical Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  ## GitHub Activity
+
+You can explore my repositories and follow my
+progress as I continue learning and building.
+
+[View My Repositories](https://github.com/nandi-1009?tab=repositories)
 </p>
 
 ---
