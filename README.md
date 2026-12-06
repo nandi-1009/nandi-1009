@@ -1,8 +1,4 @@
 
-<!-- ===================================== -->
-<!-- SNEHA NANDI | GITHUB PROFILE README   -->
-<!-- ===================================== -->
-
 <h1 align="center">Hi, I'm Sneha Nandi</h1>
 
 <h3 align="center">
@@ -10,30 +6,33 @@
 </h3>
 
 <p align="center">
-  <i>Building my skills.</i>
+  Aspiring Developer | Lifelong Learner
+</p>
+
+<p align="center">
+  <i>Learning, building and growing through code.</i>
 </p>
 
 ---
 
 ## About Me
 
-- 🎓 2nd-year B.Tech student in Information Technology.
-- 💻 Currently learning C, Python and HTML.
-- 🌱 Interested in software development and problem-solving.
-- 🚀 Exploring new technologies and building projects.
-- 📚 Always curious to learn something new.
+- 🎓 2nd-year B.Tech Information Technology student.
+- 💻 Learning C, Python and Web Development.
+- 🌱 Exploring Data Structures and Algorithms.
+- 🚀 Interested in software development and problem-solving.
+- 📚 Always looking to learn and improve.
 
 ---
 
 ## Technical Skills
 
 <p align="center">
-  ## GitHub Activity
-
-You can explore my repositories and follow my
-progress as I continue learning and building.
-
-[View My Repositories](https://github.com/nandi-1009?tab=repositories)
+  <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" />
 </p>
 
 ---
@@ -42,55 +41,25 @@ progress as I continue learning and building.
 
 - Data Structures and Algorithms
 - Git and GitHub
+- Python Programming
 - Web Development
-- Programming fundamentals
 
 ---
 
-## Featured Projects
-
-<p align="center">
-  <i>My projects will be showcased here as I continue building.</i>
-</p>
-
-<!-- Add your project cards here as you create repositories -->
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=nandi-1009&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF"
-    height="160"
-    alt="GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandi-1009&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=AAAAAA"
-    height="140"
-    alt="Top Languages"
-  />
-</p>
-
----
-
-## Connect With Me
+## GitHub
 
 <p align="center">
   <a href="https://github.com/nandi-1009">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Profile-black?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <b>Thanks for visiting my profile!</b>
+  <i>Building my skills, one commit at a time.</i>
 </p>
 
 <p align="center">
-  <i>Keep learning. Keep building. Keep growing.</i>
+  Thanks for visiting my profile!
 </p>
