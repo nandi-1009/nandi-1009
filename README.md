@@ -10,7 +10,7 @@
 </h3>
 
 <p align="center">
-  <i>Building my skills, one line of code at a time.</i>
+  <i>Building my skills.</i>
 </p>
 
 ---
