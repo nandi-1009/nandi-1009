@@ -9,10 +9,8 @@
   B.Tech Information Technology Student
 </h3>
 
-
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=450&lines=Aspiring+Software+Developer;Learning+and+Building;Exploring+New+Technologies" alt="Typing SVG" />
+  <i>Building my skills, one line of code at a time.</i>
 </p>
 
 ---
